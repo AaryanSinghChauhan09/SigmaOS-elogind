@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 7 source file(s), ~1446 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** feat: implement elogind-compatible login/session manager (2026-12-25)
+- **Last commit:** docs: sync wiki maturity to Beta (2026-12-25)
 - **Working tree:** clean
 
 ## Connection status
