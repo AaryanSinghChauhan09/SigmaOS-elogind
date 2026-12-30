@@ -74,7 +74,7 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: SigmaOS-elogind
+Description: elogind-compatible login/session manager
  SigmaOS-elogind — elogind-compatible login/session manager.
 CTL
 
