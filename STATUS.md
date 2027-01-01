@@ -22,3 +22,16 @@ device tagging with uaccess · atomic JSON state · loginctl-style CLI with
 
 `model`/`state`/`runner`/`manager` modules; `Runner` trait isolates real
 syscalls (`/proc`, `chvt`, `setsid`, `kill`) from test doubles.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** D-Bus logind API surface (org.freedesktop.login1) and /etc/passwd-backed user DB
+- **Test evidence:** 14 tests: manager lifecycle/linger/terminate/reap/device tests + e2e flows; CLI verified end-to-end (user/seat/session/linger/json)
+- Declared next milestone: D-Bus logind API surface (org.freedesktop.login1) and /etc/passwd-backed user DB
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
