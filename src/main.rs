@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-elogind — loginctl-style CLI for the elogind manager.
 
 use std::path::PathBuf;
