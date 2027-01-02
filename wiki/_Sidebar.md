@@ -1,6 +1,7 @@
 ## SigmaOS-elogind
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-elogind — Development Plan
 - [elogind_Wiki](elogind_Wiki.md) — SigmaOS-elogind Component Wiki
 
 ## Fleet
